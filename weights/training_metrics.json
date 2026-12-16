@@ -1,0 +1,62 @@
+{
+  "best_epoch": 24,
+  "best_val_accuracy": 99.92,
+  "classes": [
+    "FRESH",
+    "HALF_FRESH",
+    "NOT_MEAT",
+    "SPOILED"
+  ],
+  "per_class_metrics": {
+    "FRESH": {
+      "precision": 99.8,
+      "recall": 100.0,
+      "f1_score": 99.9,
+      "support": 1007
+    },
+    "HALF_FRESH": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "support": 509
+    },
+    "NOT_MEAT": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "support": 482
+    },
+    "SPOILED": {
+      "precision": 100.0,
+      "recall": 99.66,
+      "f1_score": 99.83,
+      "support": 594
+    }
+  },
+  "confusion_matrix": [
+    [
+      1007,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      509,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      482,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      592
+    ]
+  ]
+}

@@ -1,0 +1,2 @@
+# Thư mục chứa model weights đã huấn luyện
+# File weights tốt nhất sẽ tự động được lưu tại: weights/mobilenetv2_meat_best.pth

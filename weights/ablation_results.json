@@ -1,0 +1,148 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "val_samples": 2592,
+  "classes": [
+    "FRESH",
+    "HALF_FRESH",
+    "NOT_MEAT",
+    "SPOILED"
+  ],
+  "baseline_mobilenetv2": {
+    "params": 2882820,
+    "eval": {
+      "correct": 2585,
+      "total": 2592,
+      "accuracy": 99.73,
+      "macro_precision": 99.83,
+      "macro_recall": 99.7,
+      "macro_f1": 99.76,
+      "per_class": {
+        "FRESH": {
+          "precision": 99.31,
+          "recall": 100.0,
+          "f1_score": 99.65,
+          "support": 1007
+        },
+        "HALF_FRESH": {
+          "precision": 100.0,
+          "recall": 99.8,
+          "f1_score": 99.9,
+          "support": 509
+        },
+        "NOT_MEAT": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "support": 482
+        },
+        "SPOILED": {
+          "precision": 100.0,
+          "recall": 98.99,
+          "f1_score": 99.49,
+          "support": 594
+        }
+      },
+      "confusion_matrix": [
+        [
+          1007,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          508,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          482,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          588
+        ]
+      ]
+    },
+    "latency": {
+      "n_runs": 100,
+      "mean_ms": 7.27,
+      "std_ms": 2.44,
+      "p95_ms": 12.44
+    }
+  },
+  "tracetrust_cbam_dualpool": {
+    "params": 3743080,
+    "eval": {
+      "correct": 2590,
+      "total": 2592,
+      "accuracy": 99.92,
+      "macro_precision": 99.95,
+      "macro_recall": 99.91,
+      "macro_f1": 99.93,
+      "per_class": {
+        "FRESH": {
+          "precision": 99.8,
+          "recall": 100.0,
+          "f1_score": 99.9,
+          "support": 1007
+        },
+        "HALF_FRESH": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "support": 509
+        },
+        "NOT_MEAT": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "support": 482
+        },
+        "SPOILED": {
+          "precision": 100.0,
+          "recall": 99.66,
+          "f1_score": 99.83,
+          "support": 594
+        }
+      },
+      "confusion_matrix": [
+        [
+          1007,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          509,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          482,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          592
+        ]
+      ]
+    },
+    "latency": {
+      "n_runs": 100,
+      "mean_ms": 5.92,
+      "std_ms": 1.03,
+      "p95_ms": 8.01
+    }
+  }
+}

@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  ai-service:
+    build: .
+    container_name: tracetrust-ai-fastapi
+    restart: "no"
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - FORCE_CPU=1
+    volumes:
+      - ./:/app
+    networks:
+      - tracetrust-network
+
+networks:
+  tracetrust-network:
+    external: true

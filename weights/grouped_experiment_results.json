@@ -1,0 +1,365 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "split_summary": {
+    "counts": {
+      "train": {
+        "FRESH": 3538,
+        "HALF_FRESH": 1772,
+        "SPOILED": 2062,
+        "NOT_MEAT": 1687
+      },
+      "val": {
+        "FRESH": 765,
+        "HALF_FRESH": 383,
+        "SPOILED": 448,
+        "NOT_MEAT": 361
+      },
+      "test": {
+        "FRESH": 734,
+        "HALF_FRESH": 390,
+        "SPOILED": 464,
+        "NOT_MEAT": 363
+      }
+    },
+    "totals": {
+      "train": 9059,
+      "val": 1957,
+      "test": 1951
+    }
+  },
+  "classes": [
+    "FRESH",
+    "HALF_FRESH",
+    "NOT_MEAT",
+    "SPOILED"
+  ],
+  "baseline_mobilenetv2": {
+    "best_epoch": 10,
+    "params": 2882820,
+    "val": {
+      "correct": 1954,
+      "total": 1957,
+      "accuracy": 99.85,
+      "macro_precision": 99.9,
+      "macro_recall": 99.81,
+      "macro_f1": 99.85,
+      "per_class": {
+        "FRESH": {
+          "precision": 99.61,
+          "recall": 100.0,
+          "f1_score": 99.8,
+          "support": 765
+        },
+        "HALF_FRESH": {
+          "precision": 100.0,
+          "recall": 99.22,
+          "f1_score": 99.61,
+          "support": 383
+        },
+        "NOT_MEAT": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "support": 361
+        },
+        "SPOILED": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "support": 448
+        }
+      },
+      "confusion_matrix": [
+        [
+          765,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          380,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          361,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          448
+        ]
+      ],
+      "roc_auc": {
+        "FRESH": 1.0,
+        "HALF_FRESH": 1.0,
+        "NOT_MEAT": 1.0,
+        "SPOILED": 1.0
+      },
+      "macro_auc": 1.0,
+      "ood_summary": {
+        "id_count": 1596,
+        "ood_count": 361,
+        "id_s_meat_mean": 0.9783,
+        "id_s_meat_min": 0.7554,
+        "ood_s_meat_mean": 0.0375,
+        "ood_s_meat_max": 0.4877,
+        "ood_rejection_at_0_55": 100.0,
+        "id_pass_at_0_55": 100.0
+      }
+    },
+    "test": {
+      "correct": 1944,
+      "total": 1951,
+      "accuracy": 99.64,
+      "macro_precision": 99.68,
+      "macro_recall": 99.66,
+      "macro_f1": 99.67,
+      "per_class": {
+        "FRESH": {
+          "precision": 99.46,
+          "recall": 99.59,
+          "f1_score": 99.52,
+          "support": 734
+        },
+        "HALF_FRESH": {
+          "precision": 99.74,
+          "recall": 99.49,
+          "f1_score": 99.61,
+          "support": 390
+        },
+        "NOT_MEAT": {
+          "precision": 99.73,
+          "recall": 100.0,
+          "f1_score": 99.86,
+          "support": 363
+        },
+        "SPOILED": {
+          "precision": 99.78,
+          "recall": 99.57,
+          "f1_score": 99.68,
+          "support": 464
+        }
+      },
+      "confusion_matrix": [
+        [
+          731,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          388,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          363,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          462
+        ]
+      ],
+      "roc_auc": {
+        "FRESH": 0.9999,
+        "HALF_FRESH": 1.0,
+        "NOT_MEAT": 1.0,
+        "SPOILED": 1.0
+      },
+      "macro_auc": 1.0,
+      "ood_summary": {
+        "id_count": 1588,
+        "ood_count": 363,
+        "id_s_meat_mean": 0.9781,
+        "id_s_meat_min": 0.1066,
+        "ood_s_meat_mean": 0.0377,
+        "ood_s_meat_max": 0.3436,
+        "ood_rejection_at_0_55": 100.0,
+        "id_pass_at_0_55": 99.94
+      }
+    },
+    "latency": {
+      "n_runs": 100,
+      "mean_ms": 6.25,
+      "std_ms": 1.56,
+      "p95_ms": 9.68
+    }
+  },
+  "tracetrust_cbam_dualpool": {
+    "best_epoch": 11,
+    "train_time_min": 19.27,
+    "params": 3743080,
+    "val": {
+      "correct": 1953,
+      "total": 1957,
+      "accuracy": 99.8,
+      "macro_precision": 99.77,
+      "macro_recall": 99.8,
+      "macro_f1": 99.78,
+      "per_class": {
+        "FRESH": {
+          "precision": 99.87,
+          "recall": 99.87,
+          "f1_score": 99.87,
+          "support": 765
+        },
+        "HALF_FRESH": {
+          "precision": 99.22,
+          "recall": 100.0,
+          "f1_score": 99.61,
+          "support": 383
+        },
+        "NOT_MEAT": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "support": 361
+        },
+        "SPOILED": {
+          "precision": 100.0,
+          "recall": 99.33,
+          "f1_score": 99.66,
+          "support": 448
+        }
+      },
+      "confusion_matrix": [
+        [
+          764,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          383,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          361,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          445
+        ]
+      ],
+      "roc_auc": {
+        "FRESH": 1.0,
+        "HALF_FRESH": 1.0,
+        "NOT_MEAT": 1.0,
+        "SPOILED": 1.0
+      },
+      "macro_auc": 1.0,
+      "ood_summary": {
+        "id_count": 1596,
+        "ood_count": 361,
+        "id_s_meat_mean": 0.976,
+        "id_s_meat_min": 0.6389,
+        "ood_s_meat_mean": 0.0397,
+        "ood_s_meat_max": 0.4578,
+        "ood_rejection_at_0_55": 100.0,
+        "id_pass_at_0_55": 100.0
+      }
+    },
+    "test": {
+      "correct": 1943,
+      "total": 1951,
+      "accuracy": 99.59,
+      "macro_precision": 99.55,
+      "macro_recall": 99.67,
+      "macro_f1": 99.61,
+      "per_class": {
+        "FRESH": {
+          "precision": 99.73,
+          "recall": 99.32,
+          "f1_score": 99.52,
+          "support": 734
+        },
+        "HALF_FRESH": {
+          "precision": 99.24,
+          "recall": 100.0,
+          "f1_score": 99.62,
+          "support": 390
+        },
+        "NOT_MEAT": {
+          "precision": 99.45,
+          "recall": 100.0,
+          "f1_score": 99.73,
+          "support": 363
+        },
+        "SPOILED": {
+          "precision": 99.78,
+          "recall": 99.35,
+          "f1_score": 99.57,
+          "support": 464
+        }
+      },
+      "confusion_matrix": [
+        [
+          729,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          390,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          363,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          461
+        ]
+      ],
+      "roc_auc": {
+        "FRESH": 0.9999,
+        "HALF_FRESH": 1.0,
+        "NOT_MEAT": 1.0,
+        "SPOILED": 1.0
+      },
+      "macro_auc": 1.0,
+      "ood_summary": {
+        "id_count": 1588,
+        "ood_count": 363,
+        "id_s_meat_mean": 0.9755,
+        "id_s_meat_min": 0.1626,
+        "ood_s_meat_mean": 0.0399,
+        "ood_s_meat_max": 0.2248,
+        "ood_rejection_at_0_55": 100.0,
+        "id_pass_at_0_55": 99.87
+      }
+    },
+    "latency": {
+      "n_runs": 100,
+      "mean_ms": 6.15,
+      "std_ms": 1.29,
+      "p95_ms": 8.64
+    }
+  }
+}
